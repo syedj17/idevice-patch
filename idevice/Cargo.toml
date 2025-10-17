@@ -11,7 +11,7 @@ keywords = ["lockdownd", "ios"]
 
 
 [dependencies]
-tokio = { version = "1.43", features = ["io-util"] }
+tokio = { version = "1.48", features = ["io-util"] }
 tokio-rustls = "0.26"
 rustls = "0.23"
 
@@ -51,7 +51,7 @@ x509-cert = { version = "0.2", optional = true, features = [
 obfstr = { version = "0.4", optional = true }
 
 [dev-dependencies]
-tokio = { version = "1.43", features = ["full"] }
+tokio = { version = "1.48", features = ["full"] }
 tun-rs = { version = "2.0.8", features = ["async_tokio"] }
 bytes = "1.10.1"
 
