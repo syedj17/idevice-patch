@@ -11,7 +11,7 @@ keywords = ["lockdownd", "ios"]
 
 
 [dependencies]
-tokio = { version = "1.43", features = ["io-util"] }
+tokio = { version = "1.50", features = ["io-util"] }
 tokio-rustls = "0.26"
 rustls = "0.23"
 
@@ -31,7 +31,7 @@ chrono = { version = "0.4.40", optional = true, default-features = false }
 serde_json = { version = "1", optional = true }
 json = { version = "0.12", optional = true }
 byteorder = { version = "1.5", optional = true }
-bytes = { version = "1.10", optional = true }
+bytes = { version = "1.11", optional = true }
 
 reqwest = { version = "0.12", features = [
   "json",
@@ -51,9 +51,9 @@ x509-cert = { version = "0.2", optional = true, features = [
 obfstr = { version = "0.4", optional = true }
 
 [dev-dependencies]
-tokio = { version = "1.43", features = ["full"] }
+tokio = { version = "1.50", features = ["full"] }
 tun-rs = { version = "2.0.8", features = ["async_tokio"] }
-bytes = "1.10.1"
+bytes = "1.11.1"
 
 [features]
 afc = ["dep:chrono"]
